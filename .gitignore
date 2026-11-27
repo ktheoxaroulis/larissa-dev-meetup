@@ -1,0 +1,19 @@
+# secrets and state: never commit
+infra/terraform.tfvars
+infra/*.tfstate*
+infra/.terraform/
+infra/.terraform.lock.hcl
+links.txt
+qr-cards.html
+qr-screen.html
+presenter.html
+# local Python environments
+workshop/
+.venv/
+# build output
+build/
+__pycache__/
+# private chat export
+chat-log/
+qr-tokens.json
+presenter-version.js

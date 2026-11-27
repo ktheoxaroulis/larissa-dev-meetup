@@ -1,0 +1,7 @@
+{
+  "tables": [
+    {"id": "t01", "name": "Left", "seats": 30},
+    {"id": "t02", "name": "Center", "seats": 30},
+    {"id": "t03", "name": "Right", "seats": 30}
+  ]
+}

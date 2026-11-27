@@ -1,0 +1,10 @@
+# Copy to terraform.tfvars (it is in .gitignore) and fill in.
+region       = "eu-central-1"
+budget_email = "you@example.com"   # budget alerts
+budget_usd   = 10                  # USD; 10 USD stays under 10 EUR
+
+# Optional
+# model_id          = "claude-haiku-5-5"
+# window_minutes    = 15
+# orders_per_seat   = 2
+# max_active_orders = 10

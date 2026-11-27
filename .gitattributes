@@ -1,0 +1,6 @@
+# Keep LF everywhere: the bash scripts, Dockerfile and Lambda code run on Linux
+# (WSL, Git Bash, AWS). A CRLF checkout on Windows would break them ($'\r').
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.zip binary
+*.pptx binary
